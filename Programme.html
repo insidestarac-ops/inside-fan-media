@@ -208,79 +208,6 @@
     text-align: center !important;
   }
 }
-
-
-
-/* ===== GRILLE DES RÔLES DU MUSICAL ===== */
-.roles-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-  margin-bottom: 30px;
-}
-
-.role-card {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  background: #13082B;
-  border-radius: 14px;
-  padding: 14px 20px;
-  border: 1px solid rgba(255, 255, 255, 0.04);
-  transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-.role-card:hover {
-  background: #190C36;
-  border-color: rgba(239, 127, 0, 0.35);
-}
-
-.role-avatar {
-  width: 58px;
-  height: 58px;
-  object-fit: contain;
-  object-position: bottom center;
-  flex-shrink: 0;
-  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
-}
-
-.role-info {
-  display: flex;
-  flex-direction: column;
-}
-
-.role-student {
-  font-size: 12px;
-  font-weight: 900;
-  color: #EF7F00;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-bottom: 3px;
-}
-
-.role-name {
-  font-size: 16px;
-  font-weight: 800;
-  color: #FFFFFF;
-  line-height: 1.2;
-}
-
-@media (max-width: 768px) {
-  .roles-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  .role-card {
-    padding: 12px 16px;
-  }
-  .role-avatar {
-    width: 50px;
-    height: 50px;
-  }
-  .role-name {
-    font-size: 15px;
-  }
-}
 </style>
 </head>
 
@@ -294,7 +221,7 @@
       <img src="assets/logo-star-ac.png" alt="Logo Star Academy" class="logo-univers">
       <!-- LE TITRE UNIVERSEL : Modifie-le par le vrai thème uniquement le jeudi quand tu as les infos ! -->
       <h1>Programme du Prime</h1>
-      <p>Prime 9 - Prime du Musical</p>
+      <p>Prime 10 - Prime de la Tournée</p>
     </div>
   </section>
 
@@ -319,7 +246,7 @@
     <section class="setlist-section" id="setlist-blur-target">
       <div class="setlist-container">
 
-        <!-- OUVERTURE DU PRIME -->
+        <!-- OUVERTURE DU PRIME 
         <h2 class="category-title"><span>🌟</span> Ouverture du Prime</h2>
 
         <div class="track-card">
@@ -334,12 +261,12 @@
               <strong>Elton John</strong>
             </p>
           </div>
-        </div>
+        </div>-->
 
         <!-- L'HYMNE  -->
         <h2 class="category-title"><span>🎶</span> L'Hymne</h2>
 
-         <div class="track-card">
+        <!-- <div class="track-card">
           <div class="track-avatars">
             <img src="assets/lalaland.jpg" alt="Hymne" class="track-avatar" style="object-fit: contain;">
           </div>
@@ -348,9 +275,9 @@
             <h3 class="track-song">Another Day of Sun (La La Land)</h3>
             <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Marius de Vries</strong></p>
           </div>
-        </div>
+        </div>  -->
 
-       <!-- <div class="track-card">
+        <div class="track-card">
           <div class="track-avatars">
             <img src="assets/Hymne.png" alt="Hymne" class="track-avatar" style="object-fit: contain;">
           </div>
@@ -433,33 +360,81 @@
         
         <!-- INVITÉS -->
         <h2 class="category-title"><span>🎤</span> Duo avec les artistes</h2>
-        
+
         <div class="track-card">
           <div class="track-avatars">
-            <img src="Eleves SF/Isabella.png" alt="Kylian" class="track-avatar">
+            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
           </div>
           <div class="track-details">
-            <div class="track-students">Isabella</div>
-            <h3 class="track-song">Roule</h3>
+            <div class="track-students">Cameron</div>
+            <h3 class="track-song">Que reste-t-il de moi ?</h3>
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span> 
-              <img src="Artistes/Soprano.png" class="artist-mini-pic" alt="Soprano">
-              <strong>Soprano</strong>
+              <img src="Artistes/Noor.png" class="artist-mini-pic" alt="Noor">
+              <strong>Noor</strong>
             </p>
           </div>
         </div>
 
         <div class="track-card">
           <div class="track-avatars">
+            <img src="Eleves SF/Felix.png" alt="Félix" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Félix</div>
+            <h3 class="track-song">Temps à nouveau</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span> 
+              <img src="Artistes/jla.png" class="artist-mini-pic" alt="jla">
+              <strong>Jean-Louis Aubert</strong>
+            </p>
+          </div>
+        </div>
+
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Kylian.png" alt="Kylian" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Kylian</div>
+            <h3 class="track-song">Un jour je marierai un ange</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span> 
+              <img src="Artistes/pdm.png" class="artist-mini-pic" alt="pdm">
+              <strong>Pierre de Maere</strong>
+            </p>
+          </div>
+        </div>
+
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Leeloo</div>
+            <h3 class="track-song">À la vie</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span> 
+              <img src="Artistes/Suzane.png" class="artist-mini-pic" alt="Suzane">
+              <strong>Suzane</strong>
+            </p>
+          </div>
+        </div>
+
+        
+        <div class="track-card">
+          <div class="track-avatars">
             <img src="Eleves SF/Maud.png" alt="Maud" class="track-avatar">
           </div>
           <div class="track-details">
             <div class="track-students">Maud</div>
-            <h3 class="track-song">Balance ton quoi · Libre · What You Want · Ta reine</h3>
+            <h3 class="track-song">Ne me jugez pas</h3>
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span> 
-                <img src="Artistes/Angele.png" class="artist-mini-pic" alt="Angèle">
-              <strong>Angèle</strong>
+                <img src="Artistes/CamilleL.png" class="artist-mini-pic" alt="Camille">
+              <strong>Camille Lellouche</strong>
             </p>
           </div>
         </div>
@@ -470,26 +445,11 @@
           </div>
           <div class="track-details">
             <div class="track-students">Mélina</div>
-            <h3 class="track-song">Seule dans la foule</h3>
+            <h3 class="track-song">Lost on You</h3>
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span> 
-              <img src="Artistes/Pomme.png" class="artist-mini-pic" alt="Pomme">
-              <strong>Pomme</strong>
-            </p>
-          </div>
-        </div>
-
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Leeloo</div>
-            <h3 class="track-song">Rien à fêter</h3>
-            <p class="track-artist">
-              <span class="tag-badge tag-avec">Avec</span> 
-              <img src="Artistes/Camille.png" class="artist-mini-pic" alt="Camille">
-              <strong>Camille Yembe</strong>
+              <img src="Artistes/lp.png" class="artist-mini-pic" alt="LP">
+              <strong>LP</strong>
             </p>
           </div>
         </div>
@@ -500,13 +460,30 @@
           </div>
           <div class="track-details">
             <div class="track-students">Zoé</div>
-            <h3 class="track-song">On verra</h3>
+            <h3 class="track-song">Babydoll</h3>
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span> 
-              <img src="Artistes/Angele.png" class="artist-mini-pic" alt="Angèle">
-              <strong>Angèle</strong>
+              <img src="Artistes/Jamie.png" class="artist-mini-pic" alt="Jamie Miller">
+              <strong>Jamie Miller</strong>
             </p>
           </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Isabella.png" alt="Isabella" class="track-avatar">
+            <img src="Eleves SF/Noemie.png" alt="Noemie" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Isabella & Noémie</div>
+            <h3 class="track-song">J'ai menti</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span> 
+              <img src="Artistes/Vianney.png" class="artist-mini-pic" alt="Vianney">
+              <strong>Vianney</strong>
+            </p>
+          </div>
+        </div>
+
         </div>
         
         <!-- INVITÉ SURPRISE 
@@ -527,24 +504,24 @@
           </div>
         </div> -->
 
-        <!-- COLLÉGIALE 
-        <h2 class="category-title"><span>🌟</span> Collégiale (remplace l'hymne cette semaine)</h2>
+        <!-- COLLÉGIALE -->
+        <h2 class="category-title"><span>🌟</span> Collégiale</h2>
 
         <div class="track-card">
           <div class="track-avatars">
-            <img src="assets/Gregory.png" alt="Collégiale" class="track-avatar" style="object-fit: contain;">
+            <img src="assets/tournee.png" alt="Collégiale" class="track-avatar" style="object-fit: contain;">
           </div>
           <div class="track-details">
             <div class="track-students">Les Académiciens</div>
-            <h3 class="track-song">Locked Out of Heaven</h3>
+            <h3 class="track-song">Des étoiles pleins les yeux (Hymne de la tournée 2025)</h3>
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span> 
               <img src="Artistes/Mosimann.png" class="artist-mini-pic" alt="Sheryfa">
-              <strong>Mosimann</strong>
+              <strong>Les Anciens (Ambre, Anouk, Bastiaan, Léa, Théo & Victor)</strong>
             </p>
             </p>
           </div>
-        </div> -->
+        </div> 
 
         <!-- DUO ENTRE ÉLÈVES
         <h2 class="category-title"><span>🤝</span> Duo entre Élèves</h2>
@@ -564,7 +541,7 @@
           </div>
         </div>  -->
 
-        <!-- TABLEAU CHANTÉ DANSÉ  -->
+        <!-- TABLEAU CHANTÉ DANSÉ  
         <h2 class="category-title"><span>💃</span> Tableau Chanté et Dansé</h2>
 
         <div class="track-card">
@@ -579,23 +556,169 @@
               <strong>Stromae</strong>
             </p>
           </div>
+        </div> -->
+
+      <!-- LE DÉFI DES NOMMÉS -->
+        <h2 class="category-title"><span>💃</span> Le Défi des Nommés</h2>
+
+        <div class="track-card">
+          <div class="track-avatars many-avatars">
+            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
+            <img src="Eleves SF/Felix.png" alt="Félix" class="track-avatar">
+            <img src="Eleves SF/Kylian.png" alt="Kylian" class="track-avatar">
+            <img src="Eleves SF/Maud.png" alt="Maud" class="track-avatar">
+            <img src="Eleves SF/Melina.png" alt="Mélina" class="track-avatar">
+            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Cameron, Félix, Kylian, Maud, Mélina & Zoé</div>
+            <h3 class="track-song">Memories (Souvenirs)</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Charlotte Cardin</strong>
+            </p>
+            <div style="display: flex; align-items: flex-start; gap: 10px; margin-top: 12px;">
+              <span class="tag-badge tag-regle" style="margin-top: 2px; flex-shrink: 0;">Règle</span>
+              <span style="color: #FFFFFF; font-size: 14px; font-weight: 600; line-height: 1.4;">Réaliser un tableau chanté et dansé collectif.</span>
+            </div>
+          </div>
         </div>
         
-        <!-- AUTOPORTRAIT
+        <!-- AUTOPORTRAIT-->
         <h2 class="category-title"><span>🎨</span> L'Autoportrait</h2>
 
         <div class="track-card">
           <div class="track-avatars">
-            <img src="Eleves SF/Felix.png" alt="Felix" class="track-avatar">
+            <img src="Eleves SF/Isabella.png" alt="Isabella" class="track-avatar">
+            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
+            <img src="Eleves SF/Noemie.png" alt="Noémie" class="track-avatar">
           </div>
           <div class="track-details">
-            <div class="track-students">Félix</div>
+            <div class="track-students">Isabella, Leeloo & Noémie</div>
             <h3 class="track-song"><i>Titre à découvrir sur le prime</i></h3>
             <p class="track-artist">
             </p>
           </div>
-        </div> -->
+        </div> 
 
+        <!-- MEDLEY DE LA TOURNÉE -->
+        <h2 class="category-title"><span>🚌</span> Medley de la Tournée</h2>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Cameron</div>
+            <h3 class="track-song">Pour me comprendre</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/Anouk.png" class="artist-mini-pic" alt="Anouk">
+              <strong>Anouk</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Véronique Sanson</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Felix.png" alt="Félix" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Félix</div>
+            <h3 class="track-song">A Sky Full of Stars</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/TheoP.png" class="artist-mini-pic" alt="Théo P">
+              <strong>Théo P</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Coldplay</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Kylian.png" alt="Kylian" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Kylian</div>
+            <h3 class="track-song">Aussi libre que moi</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/Ambre.png" class="artist-mini-pic" alt="Ambre">
+              <strong>Ambre</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Calogero</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Maud.png" alt="Maud" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Maud</div>
+            <h3 class="track-song">Lovely</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/Victor.png" class="artist-mini-pic" alt="Victor">
+              <strong>Victor</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Billie Eilish & Khalid</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Melina.png" alt="Mélina" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Mélina</div>
+            <h3 class="track-song">Show Me How You Burlesque</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/Lea.png" class="artist-mini-pic" alt="Léa">
+              <strong>Léa</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Christina Aguilera</strong>
+            </p>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Zoé</div>
+            <h3 class="track-song">Tainted Love</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-avec">Avec</span>
+              <img src="Artistes/Bastiaan.png" class="artist-mini-pic" alt="Bastiaan">
+              <strong>Bastiaan</strong>
+            </p>
+            <p class="track-artist" style="margin-top: 6px;">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Soft Cell</strong>
+            </p>
+          </div>
+        </div>
+
+        
         <!-- CHANSON CHALLENGE 
         <h2 class="category-title"><span>⚔️</span> La Chanson Challenge</h2>
 
@@ -618,251 +741,26 @@
           </div>
         </div> -->
 
+        <!-- LES IMMUNISES -->
+        <h2 class="category-title"><span>🛡️</span> Immuisées</h2>
 
-        <!-- TABLEAU DES MISÉRABLES -->
-        <h2 class="category-title"><span>🎭</span> Tableau des Misérables</h2>
-        
         <div class="track-card">
           <div class="track-avatars">
+            <img src="Eleves SF/Isabella.png" alt="Isabella" class="track-avatar">
+            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
             <img src="Eleves SF/Noemie.png" alt="Noémie" class="track-avatar">
           </div>
           <div class="track-details">
-            <div class="track-students">Noémie</div>
-            <h3 class="track-song">J’avais rêvé (I Dreamed a Dream)</h3>
+            <div class="track-students">Isabella, Leeloo & Noémie</div>
+            <h3 class="track-song">Are You Gonna Go My Way</h3>
             <p class="track-artist">
-              <span class="tag-badge tag-de">De</span>
-              <strong>Les Misérables</strong>
+              <span class="tag-badge tag-de">De</span> 
+              <strong>Lenny Kravitz</strong>
             </p>
-            <div style="margin-top: 10px;">
-              <span class="tag-badge tag-inter">Choisi par Ladislas Chollat</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- LA COMÉDIE MUSICALE : LES RÔLES -->
-        <h2 class="category-title"><span>🎬</span> Le Musical : Les Rôles</h2>
-        
-        <div class="roles-grid">
-          <div class="role-card">
-            <img src="Eleves SF/Zoe.png" alt="Zoé" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Zoé</span>
-              <span class="role-name">La future star</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Cameron.png" alt="Cameron" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Cameron</span>
-              <span class="role-name">Le petit-ami</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Maud.png" alt="Maud" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Maud</span>
-              <span class="role-name">La productrice</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Leeloo</span>
-              <span class="role-name">L'assistante 1</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Noemie.png" alt="Noémie" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Noémie</span>
-              <span class="role-name">L'assistante 2</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Melina.png" alt="Mélina" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Mélina</span>
-              <span class="role-name">La chanteuse de rue</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Isabella.png" alt="Isabella" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Isabella</span>
-              <span class="role-name">La relookeuse</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Kylian.png" alt="Kylian" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Kylian</span>
-              <span class="role-name">Le candidat 1</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Felix.png" alt="Félix" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Félix</span>
-              <span class="role-name">Le candidat 2</span>
-            </div>
-          </div>
-        
-          <div class="role-card">
-            <img src="Eleves SF/Brieuc.png" alt="Brieuc" class="role-avatar">
-            <div class="role-info">
-              <span class="role-student">Brieuc</span>
-              <span class="role-name">Le candidat 3</span>
-            </div>
-          </div>
-        </div>
-        
-        <!-- LA COMÉDIE MUSICALE : LES CHANSONS -->
-        <h2 class="category-title"><span>🎶</span> Le Musical : Les Chansons</h2>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Zoé</div>
-            <h3 class="track-song">Où je vais</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Amel Bent</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Cameron</div>
-            <h3 class="track-song">L’encre de tes yeux</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Francis Cabrel</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Kylian.png" alt="Kylian" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Kylian</div>
-            <h3 class="track-song">Toi et moi</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Jul</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Melina.png" alt="Mélina" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Mélina</div>
-            <h3 class="track-song">Another Day of Sun</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Marius de Vries</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Brieuc.png" alt="Brieuc" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Brieuc</div>
-            <h3 class="track-song">Dans ta vie</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Sylvie Vartan</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
-            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Zoé & Cameron</div>
-            <h3 class="track-song">On ira</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Jean-Jacques Goldman</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Zoé</div>
-            <h3 class="track-song">Vie d’artiste</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>La Zarra</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Melina.png" alt="Mélina" class="track-avatar">
-            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Mélina & Zoé</div>
-            <h3 class="track-song">Sous le ciel de Paris</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">Version de</span> <strong>Édith Piaf</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
-            <img src="Eleves SF/Noemie.png" alt="Noémie" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Leeloo & Noémie</div>
-            <h3 class="track-song">Tu m’oublieras</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Larusso</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Noemie.png" alt="Noémie" class="track-avatar">
-            <img src="Eleves SF/Maud.png" alt="Maud" class="track-avatar">
-            <img src="Eleves SF/Leeloo.png" alt="Leeloo" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Noémie, Maud & Leeloo</div>
-            <h3 class="track-song">Je veux</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Zaz</strong></p>
-          </div>
-        </div>
-        
-        <div class="track-card">
-          <div class="track-avatars">
-            <img src="Eleves SF/Felix.png" alt="Félix" class="track-avatar">
-          </div>
-          <div class="track-details">
-            <div class="track-students">Félix</div>
-            <h3 class="track-song">Le petit pêcheur</h3>
-            <p class="track-artist"><span class="tag-badge tag-de">De</span> <strong>Manon Lisa</strong></p>
           </div>
         </div>
 
-
-
-
-
-
-
-
-        
-
-        <!-- BATTLE DU TOP 3 -->
+        <!-- BATTLE DU TOP 3
         <h2 class="category-title"><span>🛡️</span> Battle du Top 3</h2>
 
         <div class="track-card">
@@ -883,9 +781,103 @@
               <span style="color: #FFFFFF; font-size: 14px; font-weight: 600; line-height: 1.4;">Ils s’affronteront lors du prime avec l'objectif de gagner l’immunité.</span>
             </div>
           </div>
+        </div> -->
+
+
+      <!-- LES NOMMÉS (TRIÉS PAR ORDRE ALPHABÉTIQUE) -->
+        <h2 class="category-title"><span>🚨</span> Solo des Nommés</h2>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Cameron.png" alt="Cameron" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Cameron</div>
+            <h3 class="track-song">Monde Nouveau</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Feu! Chatterton</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommé</span></div>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Felix.png" alt="Félix" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Félix</div>
+            <h3 class="track-song">Imagine</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>John Lennon</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommé</span></div>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Kylian.png" alt="Kylian" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Kylian</div>
+            <h3 class="track-song">When We Were Young</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Adele</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommé</span></div>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Maud.png" alt="Maud" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Maud</div>
+            <h3 class="track-song">Adieu mon amour</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Helena</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommée</span></div>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Melina.png" alt="Mélina" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Mélina</div>
+            <h3 class="track-song">Vole</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Céline Dion</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommée</span></div>
+          </div>
+        </div>
+
+        <div class="track-card">
+          <div class="track-avatars">
+            <img src="Eleves SF/Zoe.png" alt="Zoé" class="track-avatar">
+          </div>
+          <div class="track-details">
+            <div class="track-students">Zoé</div>
+            <h3 class="track-song">I'll Never Love Again</h3>
+            <p class="track-artist">
+              <span class="tag-badge tag-de">De</span>
+              <strong>Lady Gaga</strong>
+            </p>
+            <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommée</span></div>
+          </div>
         </div>
         
-        <!-- LES NOMMÉS (TRIÉS PAR ORDRE ALPHABÉTIQUE) -->
+        <!-- LES NOMMÉS (TRIÉS PAR ORDRE ALPHABÉTIQUE) 
         <h2 class="category-title"><span>🚨</span> Les Nommés de la Semaine</h2>
 
         <div class="track-card">
@@ -931,7 +923,7 @@
             </p>
             <div style="margin-top: 8px;"><span class="tag-badge tag-nomme">Nommé</span></div>
           </div>
-        </div> 
+        </div> -->
 
       </div>
     </section>
