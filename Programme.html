@@ -631,7 +631,7 @@
             <p class="track-artist">
               <span class="tag-badge tag-avec">Avec</span>
               <img src="Artistes/TheoP.png" class="artist-mini-pic" alt="Théo P">
-              <strong>Théo P</strong>
+              <strong>Théo</strong>
             </p>
             <p class="track-artist" style="margin-top: 6px;">
               <span class="tag-badge tag-de">De</span>
@@ -930,7 +930,7 @@
 
 <div id="footer-placeholder"></div>
 
-<!-- SCRIPT MAGIQUE : FLOU + CHRONO (VENDREDI 21H10) + SÉCURITÉ FIREBASE-->
+<!-- SCRIPT MAGIQUE : FLOU + CHRONO (VENDREDI 21H10) + SÉCURITÉ FIREBASE
 <script>
   // 1. Initialisation de Firebase avec tes accès
   const firebaseConfig = {
@@ -1003,15 +1003,15 @@
 
   // Actualise le chrono toutes les secondes
   setInterval(gererTeasingProgramme, 1000);
-</script>
+</script>-->
 
-<!-- SCRIPT MAGIQUE : FLOU + CHRONO (JEUDI 22H45) + SÉCURITÉ FIREBASE 
+<!-- SCRIPT MAGIQUE : FLOU + CHRONO (JEUDI 21H10) + SÉCURITÉ FIREBASE -->
 <script>
   // 1. Initialisation de Firebase avec tes accès
   const firebaseConfig = {
     apiKey: "AIzaSyAgmhwesxB9uDwXc-JrsyAXFsggkirpczY",
-    authDomain: "://firebaseapp.com",
-    databaseURL: "https://firebasedatabase.app",
+    authDomain: "inside-fan-media.firebaseapp.com",
+    databaseURL: "https://inside-fan-media-default-rtdb.europe-west1.firebasedatabase.app",
     projectId: "inside-fan-media"
   };
   if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }
@@ -1031,9 +1031,9 @@
     const heure = maintenant.getHours();
     const minutes = maintenant.getMinutes();
 
-    // La page est OUVERTE publiquement : Jeudi APRÈS 22h45, et Vendredi entier
+    // La page est OUVERTE publiquement : Jeudi APRÈS 21h10, et Vendredi entier
     let estOuvertPubliquement = false;
-    if (jour === 4 && (heure > 22 || (heure === 22 && minutes >= 45))) {
+    if (jour === 4 && (heure > 21 || (heure === 21 && minutes >= 10))) {
         estOuvertPubliquement = true;
     } else if (jour === 5) {
         estOuvertPubliquement = true;
@@ -1051,17 +1051,17 @@
       setlistBlock.classList.add("locked-blur");
       overlay.style.display = "flex";
       
-      // Calcul du temps jusqu'au prochain Jeudi à 22h45
+      // Calcul du temps jusqu'au prochain Jeudi à 21h10
       let prochainJeudi = new Date();
       let joursAajouter = (4 - jour + 7) % 7;
       
-      // Sécurité : si on est jeudi avant 22h45, on vise aujourd'hui
-      if (jour === 4 && (heure < 22 || (heure === 22 && minutes < 45))) { 
+      // Sécurité : si on est jeudi avant 21h10, on vise aujourd'hui
+      if (jour === 4 && (heure < 21 || (heure === 21 && minutes < 10))) { 
           joursAajouter = 0; 
       }
       
       prochainJeudi.setDate(maintenant.getDate() + joursAajouter);
-      prochainJeudi.setHours(22, 45, 0, 0);
+      prochainJeudi.setHours(21, 10, 0, 0);
 
       const diff = prochainJeudi - maintenant;
       const d = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -1078,7 +1078,7 @@
 
   // Actualise le chrono toutes les secondes
   setInterval(gererTeasingProgramme, 1000);
-</script>-->
+</script>
 
 
 <script src="header.js"></script>
