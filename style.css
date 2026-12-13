@@ -1541,6 +1541,52 @@ html, body {
 .etiquette.tag-annonces-rep { background: linear-gradient(145deg, #FFC475, #E69D45) !important; color: #FFFFFF !important; border-radius: 8px !important; font-size: 8px !important; font-weight: 900 !important; }
 .etiquette.tag-all-access { background: linear-gradient(90deg, #85374C, #5C1E2F) !important; color: #FFFFFF !important; border-radius: 8px !important; font-size: 14px !important; font-weight: 900 !important; }
 
+
+/* Master Class (arrondis inversés par rapport à Danse) */
+.etiquette.tag-master-class {
+    background: linear-gradient(145deg, #A33F7B, #7B2558) !important;
+    color: #FFF0F6 !important;
+    border-radius: 25px 0 25px 0 !important;
+    font-size: 19px !important;
+    font-weight: 900 !important;
+    line-height: 1.05 !important;
+    letter-spacing: 0.8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Sortie Exceptionnelle (étoile dentelée corail-rouge) */
+.etiquette.tag-sortie-exceptionnelle {
+    background: linear-gradient(145deg, #F46A4E, #D9452E) !important;
+    color: #FFF1E6 !important;
+    border-radius: 0 !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1.05 !important;
+    clip-path: polygon(
+        100% 50%, 89.4% 56.4%, 97% 67.1%, 84.6% 68.5%, 88.3% 82.1%, 75.7% 78.3%,
+        75% 93.3%, 63.7% 84.8%, 58.7% 99.2%, 50% 87%, 41.3% 99.2%, 36.3% 84.8%,
+        25% 93.3%, 24.3% 78.3%, 11.7% 82.1%, 15.4% 68.5%, 3% 67.1%, 10.6% 56.4%,
+        0% 50%, 10.6% 43.6%, 3% 32.9%, 15.4% 31.5%, 11.7% 17.9%, 24.3% 21.7%,
+        25% 6.7%, 36.3% 15.2%, 41.3% 0.8%, 50% 13%, 58.7% 0.8%, 63.7% 15.2%,
+        75% 6.7%, 75.7% 21.7%, 88.3% 17.9%, 84.6% 31.5%, 97% 32.9%, 89.4% 43.6%
+    );
+}
+.etiquette.tag-sortie-exceptionnelle .sortie-top {
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    letter-spacing: 1px !important;
+    line-height: 1 !important;
+}
+.etiquette.tag-sortie-exceptionnelle .sortie-bot {
+    font-size: 8.5px !important;
+    font-weight: 900 !important;
+    letter-spacing: 0.3px !important;
+    margin-top: 2px;
+}
+
 /* ==================================================================
    13 — PLANNING INTERACTIF (version consolidée)
    ================================================================== */
