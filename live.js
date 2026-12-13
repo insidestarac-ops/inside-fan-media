@@ -461,7 +461,7 @@ const SEMAINE_TYPE = [
     ["vendredi", 8, "start-00", "h-0-5", "tag-reveil"],
     ["samedi", 7, "start-00", "h-journee", "tag-showtime"], // Jusqu'à minuit
     ["dimanche", 8, "start-00", "h-0-5", "tag-reveil"],
-    ["dimanche", 13, "start-00", "h-4-5", "tag-debrief"]
+    ["dimanche", 12, "start-00", "h-4-5", "tag-debrief"] // <-- Modifié : 12h00 + 4h30 = 16h30
 ];
 
 function chargerSemaineType() {
