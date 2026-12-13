@@ -430,6 +430,8 @@ function texteEtiquette(type, duree) {
         case "tag-entretien-dir": return "ENTRETIEN DIRECTEUR";
         case "tag-annonces-rep":  return "ANNONCES RÉPÉTITRICES";
         case "tag-all-access":    return "ALL ACCESS<br>DU DIRECTEUR";
+        case "tag-master-class":       return "MASTER<br>CLASS";
+        case "tag-sortie-exceptionnelle": return "<span class='sortie-top'>SORTIE</span><span class='sortie-bot'>EXCEPTIONNELLE</span>";
         
         default:                  return type.replace("tag-", "").toUpperCase();
     }
