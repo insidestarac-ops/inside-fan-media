@@ -6,7 +6,7 @@
    01 — FONDATIONS
    Boîte CSS, police, couleurs globales, conteneur et accessibilité.
    ================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Dancing+Script:wght@700&family=Lobster&family=Oswald:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Kaushan+Script&family=Lobster&family=Oswald:wght@700&display=swap');
 
 *, *::before, *::after {
     box-sizing: border-box;
@@ -1472,25 +1472,25 @@ html, body {
     -webkit-mask: radial-gradient(circle 8px at 0 0, #0000 97%, #000) 0 0 / 51% 51% no-repeat, radial-gradient(circle 8px at 100% 0, #0000 97%, #000) 100% 0 / 51% 51% no-repeat, radial-gradient(circle 8px at 0 100%, #0000 97%, #000) 0 100% / 51% 51% no-repeat, radial-gradient(circle 8px at 100% 100%, #0000 97%, #000) 100% 100% / 51% 51% no-repeat;
 }
 
-/* Show Time — bords en demi-cercles doux + double typo SHOW / time automatique */
+/* Show Time — version finale fidèle au magnet TV */
 .planning-grid .etiquette.tag-showtime {
-    left: 1% !important;
-    width: 98% !important;
+    left: 0 !important;
+    width: 100% !important;
     top: 0 !important;
     height: calc(17 * var(--row) - var(--line) - 2px) !important;
     background:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 616' preserveAspectRatio='xMidYMid meet'%3E%3Cpath fill='%23F7ECE5' d='M90 22 Q92 44 112 46 Q92 48 90 70 Q88 48 68 46 Q88 44 90 22 Z'/%3E%3Cpath fill='%23F7ECE5' d='M78 86 Q79.5 96 88 97.5 Q79.5 99 78 109 Q76.5 99 68 97.5 Q76.5 96 78 86 Z'/%3E%3Cpath fill='%23F7ECE5' d='M67 62 C36 118 42 208 66 266 C48 206 47 122 67 62 Z'/%3E%3Cpath fill='%23F7ECE5' d='M56 534 Q58 554 76 556 Q58 558 56 578 Q54 558 36 556 Q54 554 56 534 Z'/%3E%3Cpath fill='%23F7ECE5' d='M86 566 Q87.5 576 96 577.5 Q87.5 579 86 589 Q84.5 579 76 577.5 Q84.5 576 86 566 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
-        linear-gradient(158deg, #E27C4F 0%, #C65275 34%, #A12D62 68%, #73184C 100%) !important;
-    color: #F7ECE5 !important;
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 611' preserveAspectRatio='xMidYMid meet'%3E%3Cpath fill='%23F5E9E2' d='M88 26 Q90 49 109 52 Q90 55 88 78 Q86 55 67 52 Q86 49 88 26 Z'/%3E%3Cpath fill='%23F5E9E2' d='M74 91 Q75 100.5 83 102 Q75 103.5 74 113 Q73 103.5 65 102 Q73 100.5 74 91 Z'/%3E%3Cpath fill='%23F5E9E2' d='M68 66 C34 122 36 212 68 282 C46 208 45 128 68 66 Z'/%3E%3Cpath fill='%23F5E9E2' d='M56 529 Q57.8 547.5 73 550 Q57.8 552.5 56 571 Q54.2 552.5 39 550 Q54.2 547.5 56 529 Z'/%3E%3Cpath fill='%23F5E9E2' d='M82 563.5 Q83 572.5 90.5 574 Q83 575.5 82 584.5 Q81 575.5 73.5 574 Q81 572.5 82 563.5 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+        linear-gradient(162deg, #DF7D49 0%, #C75877 35%, #9A2753 70%, #6C184A 100%) !important;
+    color: #F5E9E2 !important;
     border: 0 !important;
     border-radius: 0 !important;
     flex-direction: column !important;
     justify-content: center !important;
     align-items: center !important;
-    padding-top: 32px !important;
-    filter: drop-shadow(1px 2px 1px rgba(15, 5, 25, 0.32)) drop-shadow(2px 4px 6px rgba(15, 5, 25, 0.14)) !important;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 616' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L150 0 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 L0 616 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 Z'/%3E%3C/svg%3E") !important;
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 616' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L150 0 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 a9 22 0 0 0 0 44 L0 616 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 a9 22 0 0 0 0 -44 Z'/%3E%3C/svg%3E") !important;
+    padding-top: 52px !important;
+    filter: drop-shadow(0 2px 3px rgba(15, 5, 25, 0.22)) !important;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 611' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L150 0 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 L0 611 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 Z'/%3E%3C/svg%3E") !important;
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 611' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L150 0 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 a29 29 0 0 0 0 47 L0 611 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 a29 29 0 0 0 0 -47 Z'/%3E%3C/svg%3E") !important;
     -webkit-mask-size: 100% 100% !important;
     mask-size: 100% 100% !important;
     -webkit-mask-repeat: no-repeat !important;
@@ -1510,7 +1510,7 @@ html, body {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 6px;
+    gap: 2px;
     font-size: 0 !important;
     line-height: 1;
     text-transform: none !important;
@@ -1518,25 +1518,25 @@ html, body {
 
 .planning-grid .etiquette.tag-showtime .cursive::before {
     content: "SHOW";
-    font-family: 'Abril Fatface', 'Georgia', serif !important;
+    font-family: 'Caprasimo', 'Georgia', serif !important;
     font-size: 56px !important;
     font-weight: 400 !important;
-    letter-spacing: 1px;
-    line-height: 1;
-    color: #F7ECE5 !important;
-    text-shadow: 0 2px 5px rgba(40, 5, 25, 0.35);
+    letter-spacing: -1.5px;
+    line-height: 0.95;
+    color: #F5E9E2 !important;
+    text-shadow: 0 2px 4px rgba(40, 5, 25, 0.25);
 }
 
 .planning-grid .etiquette.tag-showtime .cursive::after {
     content: "time";
-    font-family: 'Lobster', 'Dancing Script', cursive !important;
+    font-family: 'Kaushan Script', 'Lobster', cursive !important;
     font-size: 58px !important;
     font-weight: 400 !important;
-    letter-spacing: 0;
-    line-height: 1;
-    color: #F7ECE5 !important;
-    text-shadow: 0 2px 5px rgba(40, 5, 25, 0.35);
-    transform: translateX(-5px);
+    letter-spacing: -1px;
+    line-height: 0.95;
+    color: #F5E9E2 !important;
+    text-shadow: 0 2px 4px rgba(40, 5, 25, 0.25);
+    transform: translateX(-8px);
 }
 
 /* Chant */
