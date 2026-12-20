@@ -1587,6 +1587,88 @@ html, body {
     margin-top: 2px;
 }
 
+/* Joyeux Noël (carte rouge festive + boules suspendues) */
+.etiquette.tag-noel {
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 44' preserveAspectRatio='xMidYMin meet'%3E%3Cline x1='16' y1='0' x2='16' y2='24' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Cpolygon points='16,18 18,23 23,23 19,26.5 20.5,31.5 16,28.5 11.5,31.5 13,26.5 9,23 14,23' fill='%23F2A93B'/%3E%3Cline x1='34' y1='0' x2='34' y2='14' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Ccircle cx='34' cy='18' r='4.5' fill='%237A161C' stroke='%23D95B5B' stroke-width='1'/%3E%3Cline x1='106' y1='0' x2='106' y2='16' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Cpolygon points='106,12 107.6,16 111.5,16 108.3,18.5 109.5,22.5 106,20 102.5,22.5 103.7,18.5 100.5,16 104.4,16' fill='%23E88D8D'/%3E%3Cline x1='124' y1='0' x2='124' y2='24' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Ccircle cx='124' cy='29' r='5.5' fill='%232B7A9E'/%3E%3Ccircle cx='122' cy='27' r='1.3' fill='%238ED2ED' fill-opacity='0.75'/%3E%3Ccircle cx='46' cy='34' r='1.5' fill='%23F2A93B'/%3E%3Ccircle cx='95' cy='35' r='1.3' fill='%23FFF2E6' fill-opacity='0.75'/%3E%3C/svg%3E") top center / 100% auto no-repeat,
+        linear-gradient(160deg, #B3262D, #8A171E) !important;
+    color: #FFF2E6 !important;
+    border-radius: 4px !important;
+    overflow: hidden !important;
+    padding: 16px 4px 6px !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-transform: none !important;
+}
+
+.etiquette.tag-noel::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgba(255, 242, 230, 0.2);
+    border-radius: 2px;
+    pointer-events: none;
+}
+
+.etiquette.tag-noel .noel-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: rotate(-6deg);
+    position: relative;
+    z-index: 2;
+}
+
+.etiquette.tag-noel .noel-top {
+    font-size: 18px !important;
+    font-weight: 900 !important;
+    letter-spacing: 0.8px;
+    line-height: 0.95;
+    color: #708543 !important;
+    text-transform: uppercase !important;
+    text-shadow: 0 1px 0 rgba(255, 242, 230, 0.35), 0 2px 4px rgba(0, 0, 0, 0.4);
+    white-space: nowrap;
+}
+
+.etiquette.tag-noel .noel-top::before {
+    content: "✦";
+    color: #F2A93B;
+    font-size: 10px;
+    margin-right: 3px;
+    vertical-align: middle;
+}
+
+.etiquette.tag-noel .noel-top::after {
+    content: "❄";
+    color: #E88D8D;
+    font-size: 10px;
+    margin-left: 3px;
+    vertical-align: middle;
+}
+
+.etiquette.tag-noel .noel-bot {
+    font-family: 'Georgia', 'Times New Roman', serif !important;
+    font-style: italic !important;
+    font-weight: 900 !important;
+    font-size: 31px !important;
+    line-height: 0.95;
+    color: #FFF2E6 !important;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    margin-top: 2px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.etiquette.tag-noel .noel-bot::after {
+    content: "";
+    display: block;
+    width: 84px;
+    height: 13px;
+    margin-top: 1px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18'%3E%3Cpath d='M8,13 Q55,3 108,8 Q114,9 111,13 Q106,15 103,11' fill='none' stroke='%23FFF2E6' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='72' cy='14' r='2' fill='%23F2A93B'/%3E%3Ccircle cx='82' cy='12' r='1.5' fill='%23E88D8D'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 /* ==================================================================
    13 — PLANNING INTERACTIF (version consolidée)
    ================================================================== */
