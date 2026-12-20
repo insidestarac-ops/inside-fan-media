@@ -429,6 +429,7 @@ function texteEtiquette(type, duree) {
         case "tag-annonces-dir":  return "ANNONCES DIRECTEUR";
         case "tag-entretien-dir": return "ENTRETIEN DIRECTEUR";
         case "tag-annonces-rep":  return "ANNONCES RÉPÉTITRICES";
+        case "tag-noel": return "<div class='noel-wrap'><span class='noel-top'>JOYEUX</span><span class='noel-bot'>Noël</span></div>";
         case "tag-all-access":    return "ALL ACCESS<br>DU DIRECTEUR";
         case "tag-master-class":       return "MASTER<br>CLASS";
         case "tag-sortie-exceptionnelle": return "<span class='sortie-top'>SORTIE</span><span class='sortie-bot'>EXCEPTIONNELLE</span>";
