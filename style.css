@@ -6,7 +6,7 @@
    01 — FONDATIONS
    Boîte CSS, police, couleurs globales, conteneur et accessibilité.
    ================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Oswald:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Dancing+Script:wght@700&family=Lobster&family=Oswald:wght@700&display=swap');
 
 *, *::before, *::after {
     box-sizing: border-box;
@@ -1472,23 +1472,70 @@ html, body {
     -webkit-mask: radial-gradient(circle 8px at 0 0, #0000 97%, #000) 0 0 / 51% 51% no-repeat, radial-gradient(circle 8px at 100% 0, #0000 97%, #000) 100% 0 / 51% 51% no-repeat, radial-gradient(circle 8px at 0 100%, #0000 97%, #000) 0 100% / 51% 51% no-repeat, radial-gradient(circle 8px at 100% 100%, #0000 97%, #000) 100% 100% / 51% 51% no-repeat;
 }
 
-/* Show Time */
-.etiquette.tag-showtime {
-    left: 2% !important; width: 96% !important;
-    background: linear-gradient(180deg, #F79562 0%, #E87978 32%, #CE537E 65%, #9C3077 100%) !important;
-    color: #FFF1E6 !important; border: 0 !important; border-radius: 0 !important;
-    flex-direction: column !important; justify-content: center !important; align-items: center !important;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20680%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M12%200%20L188%200%20C187.8%204.0%20189.0%2017.0%20187%2024%20C185.0%2031.0%20175.8%2035.2%20176%2042%20C176.2%2048.8%20186.3%2056.8%20188%2065%20C189.7%2073.2%20188.5%2083.3%20186%2091%20C183.5%2098.7%20172.7%20103.3%20173%20111%20C173.3%20118.7%20185.7%20128.3%20188%20137%20C190.3%20145.7%20188.8%20155.3%20187%20163%20C185.2%20170.7%20176.5%20175.3%20177%20183%20C177.5%20190.7%20188.5%20199.8%20190%20209%20C191.5%20218.2%20188.5%20230.2%20186%20238%20C183.5%20245.8%20174.5%20248.3%20175%20256%20C175.5%20263.7%20187.2%20274.5%20189%20284%20C190.8%20293.5%20188.2%20304.8%20186%20313%20C183.8%20321.2%20175.7%20325.5%20176%20333%20C176.3%20340.5%20186.5%20348.8%20188%20358%20C189.5%20367.2%20187.3%20379.7%20185%20388%20C182.7%20396.3%20173.7%20400.5%20174%20408%20C174.3%20415.5%20184.7%20424.2%20187%20433%20C189.3%20441.8%20189.7%20453.3%20188%20461%20C186.3%20468.7%20176.8%20471.8%20177%20479%20C177.2%20486.2%20187.5%20495.2%20189%20504%20C190.5%20512.8%20188.3%20524.0%20186%20532%20C183.7%20540.0%20174.7%20544.0%20175%20552%20C175.3%20560.0%20186.2%20570.3%20188%20580%20C189.8%20589.7%20188.0%20602.0%20186%20610%20C184.0%20618.0%20175.7%20621.3%20176%20628%20C176.3%20634.7%20186.0%20641.3%20188%20650%20C190.0%20658.7%20188.0%20675.0%20188%20680%20L12%20680%20C12.3%20675.0%2011.8%20658.7%2014%20650%20C16.2%20641.3%2025.3%20634.7%2025%20628%20C24.7%20621.3%2014.0%20618.0%2012%20610%20C10.0%20602.0%2010.7%20589.7%2013%20580%20C15.3%20570.3%2026.2%20560.0%2026%20552%20C25.8%20544.0%2014.0%20540.0%2012%20532%20C10.0%20524.0%2012.0%20512.8%2014%20504%20C16.0%20495.2%2024.5%20486.2%2024%20479%20C23.5%20471.8%2012.7%20468.7%2011%20461%20C9.3%20453.3%2011.7%20441.8%2014%20433%20C16.3%20424.2%2025.3%20415.5%2025%20408%20C24.7%20400.5%2014.0%20396.3%2012%20388%20C10.0%20379.7%2011.0%20367.2%2013%20358%20C15.0%20348.8%2024.3%20340.5%2024%20333%20C23.7%20325.5%2012.7%20321.2%2011%20313%20C9.3%20304.8%2011.5%20293.5%2014%20284%20C16.5%20274.5%2026.3%20263.7%2026%20256%20C25.7%20248.3%2014.3%20245.8%2012%20238%20C9.7%20230.2%2010.0%20218.2%2012%20209%20C14.0%20199.8%2024.0%20190.7%2024%20183%20C24.0%20175.3%2013.8%20170.7%2012%20163%20C10.2%20155.3%2010.7%20145.7%2013%20137%20C15.3%20128.3%2026.2%20118.7%2026%20111%20C25.8%20103.3%2014.0%2098.7%2012%2091%20C10.0%2083.3%2011.8%2073.2%2014%2065%20C16.2%2056.8%2025.3%2048.8%2025%2042%20C24.7%2035.2%2014.2%2031.0%2012%2024%20C9.8%2017.0%2012.0%204.0%2012%200%20Z%22%2F%3E%3C%2Fsvg%3E") !important;
+/* Show Time — fidèle au magnet TV (découpes ticket + double typo + étoiles & courbe) */
+.planning-grid .etiquette.tag-showtime {
+    left: 2% !important;
+    width: 96% !important;
+    top: 0 !important;
+    height: calc(17 * var(--row) - var(--line) - 2px) !important;
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 600' preserveAspectRatio='xMidYMid meet'%3E%3Cpath fill='%23F7ECE5' d='M82 22 Q84 42 102 44 Q84 46 82 66 Q80 46 62 44 Q80 42 82 22 Z'/%3E%3Cpath fill='%23F7ECE5' d='M70 80 Q71.5 90 80 91.5 Q71.5 93 70 103 Q68.5 93 60 91.5 Q68.5 90 70 80 Z'/%3E%3Cpath fill='%23F7ECE5' d='M62 56 Q28 135 55 260 Q40 140 62 56 Z'/%3E%3Cpath fill='%23F7ECE5' d='M54 522 Q56 540 72 542 Q56 544 54 562 Q52 544 36 542 Q52 540 54 522 Z'/%3E%3Cpath fill='%23F7ECE5' d='M80 554 Q81.5 563 89 564.5 Q81.5 566 80 575 Q78.5 566 71 564.5 Q78.5 563 80 554 Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+        linear-gradient(158deg, #E27C4F 0%, #C65275 34%, #A12D62 68%, #73184C 100%) !important;
+    color: #F7ECE5 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding-top: 28px !important;
+    filter: drop-shadow(1px 2px 1px rgba(15, 5, 25, 0.35)) drop-shadow(2px 4px 6px rgba(15, 5, 25, 0.16)) !important;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 600' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L100 0 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 L0 600 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 Z'/%3E%3C/svg%3E") !important;
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 600' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 0 L100 0 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 c-11 7 -11 43 0 50 L0 600 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 c11 -7 11 -43 0 -50 Z'/%3E%3C/svg%3E") !important;
     -webkit-mask-size: 100% 100% !important;
+    mask-size: 100% 100% !important;
+    -webkit-mask-repeat: no-repeat !important;
+    mask-repeat: no-repeat !important;
 }
-.etiquette.tag-showtime.h-journee { height: calc(1750% - 4px); }
-.etiquette.tag-showtime::before, .etiquette.tag-showtime::after { content: "✦"; position: absolute; color: #FFF1E6; line-height: 1; z-index: 2; }
-.etiquette.tag-showtime::before { top: 14px; right: 18%; font-size: 48px; }
-.etiquette.tag-showtime::after  { bottom: 14px; left: 18%; font-size: 48px; }
-.etiquette.tag-showtime .st-star { display: block !important; position: absolute; color: #FFF1E6; font-size: 20px; line-height: 1; z-index: 2; }
-.etiquette.tag-showtime .st-star:first-child { top: 64px; left: 30%; }
-.etiquette.tag-showtime .st-star:last-child  { bottom: 64px; right: 30%; }
-.etiquette.tag-showtime .cursive { writing-mode: vertical-rl; transform: rotate(180deg); font-family: 'Inter', system-ui, sans-serif !important; font-weight: 900 !important; text-transform: uppercase !important; font-size: 46px !important; line-height: 1; letter-spacing: 4px; color: #FFF1E6; text-shadow: 0 2px 6px rgba(0,0,0,0.25); }
+
+.planning-grid .etiquette.tag-showtime::before,
+.planning-grid .etiquette.tag-showtime::after,
+.planning-grid .etiquette.tag-showtime .st-star {
+    display: none !important;
+}
+
+.planning-grid .etiquette.tag-showtime .cursive {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    display: flex !important;
+    align-items: baseline !important;
+    justify-content: center !important;
+    gap: 10px;
+    line-height: 1;
+    color: #F7ECE5 !important;
+    text-transform: none !important;
+    text-shadow: 0 2px 5px rgba(40, 5, 25, 0.35);
+    /* Fallback propre si une ancienne carte Firebase est encore en ligne */
+    font-family: 'Abril Fatface', 'Georgia', serif !important;
+    font-size: 52px !important;
+    font-weight: 400 !important;
+}
+
+.planning-grid .etiquette.tag-showtime .st-show {
+    font-family: 'Abril Fatface', 'Georgia', serif !important;
+    font-size: 58px !important;
+    font-weight: 400 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px;
+}
+
+.planning-grid .etiquette.tag-showtime .st-time {
+    font-family: 'Dancing Script', 'Lobster', cursive !important;
+    font-size: 62px !important;
+    font-weight: 700 !important;
+    text-transform: lowercase !important;
+    letter-spacing: 0;
+    transform: translateX(6px);
+}
 
 /* Chant */
 .etiquette.tag-chant {
