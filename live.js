@@ -409,7 +409,7 @@ function texteEtiquette(type, duree) {
         case "tag-evaluations": 
           return "<span class='ev-star'>✦</span><span>ÉVALUATIONS</span><span class='ev-star'>✦</span>";
         case "tag-debrief":       return "DÉBRIEF<br>DU<br>PRIME";
-        case "tag-showtime":      return "<span class='st-star'>✦</span><span class='cursive'>show time</span><span class='st-star'>✦</span>";
+        case "tag-showtime": return "<span class='cursive'><span class='st-show'>SHOW</span><span class='st-time'>time</span></span>";
         case "tag-masterclass":   return "MASTERCLASS<br>DU DIRECTEUR";
         case "tag-tonalite":      return "PRISE DE<br>TONALITÉ";
         case "tag-cp-chant":      return "COURS PARTICULIER<br>DE CHANT";
