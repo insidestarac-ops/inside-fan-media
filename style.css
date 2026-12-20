@@ -6,6 +6,8 @@
    01 — FONDATIONS
    Boîte CSS, police, couleurs globales, conteneur et accessibilité.
    ================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Oswald:wght@700&display=swap');
+
 *, *::before, *::after {
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
@@ -18,6 +20,7 @@
     font-weight: 100 900;
     font-display: swap;
     src: url("assets/fonts/Inter-Variable.ttf") format("truetype");
+    @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Oswald:wght@700&display=swap');
 }
 
 /* Variables de couleurs réutilisables avec var(--nom). Modifier ici change plusieurs composants. */
@@ -1587,75 +1590,68 @@ html, body {
     margin-top: 2px;
 }
 
-/* Joyeux Noël (carte rouge festive + boules suspendues) */
-.etiquette.tag-noel {
+/* Joyeux Noël — format vertical 4:5 fidèle au magnet TV */
+.planning-grid .etiquette.tag-noel {
+    width: calc((var(--h, 3) * var(--row) - var(--line) - 2 * var(--gap)) * 0.80) !important;
+    max-width: 82% !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
     background:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 44' preserveAspectRatio='xMidYMin meet'%3E%3Cline x1='16' y1='0' x2='16' y2='24' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Cpolygon points='16,18 18,23 23,23 19,26.5 20.5,31.5 16,28.5 11.5,31.5 13,26.5 9,23 14,23' fill='%23F2A93B'/%3E%3Cline x1='34' y1='0' x2='34' y2='14' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Ccircle cx='34' cy='18' r='4.5' fill='%237A161C' stroke='%23D95B5B' stroke-width='1'/%3E%3Cline x1='106' y1='0' x2='106' y2='16' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Cpolygon points='106,12 107.6,16 111.5,16 108.3,18.5 109.5,22.5 106,20 102.5,22.5 103.7,18.5 100.5,16 104.4,16' fill='%23E88D8D'/%3E%3Cline x1='124' y1='0' x2='124' y2='24' stroke='%23FFF2E6' stroke-width='0.9' stroke-opacity='0.65'/%3E%3Ccircle cx='124' cy='29' r='5.5' fill='%232B7A9E'/%3E%3Ccircle cx='122' cy='27' r='1.3' fill='%238ED2ED' fill-opacity='0.75'/%3E%3Ccircle cx='46' cy='34' r='1.5' fill='%23F2A93B'/%3E%3Ccircle cx='95' cy='35' r='1.3' fill='%23FFF2E6' fill-opacity='0.75'/%3E%3C/svg%3E") top center / 100% auto no-repeat,
-        linear-gradient(160deg, #B3262D, #8A171E) !important;
-    color: #FFF2E6 !important;
-    border-radius: 4px !important;
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Crect x='4' y='4' width='92' height='117' rx='1.5' fill='none' stroke='%23F4E6D8' stroke-width='0.55' stroke-opacity='0.22'/%3E%3Ccircle cx='6.5' cy='6.5' r='1' fill='%23F4E6D8' fill-opacity='0.45'/%3E%3Ccircle cx='93.5' cy='6.5' r='1' fill='%23F4E6D8' fill-opacity='0.45'/%3E%3Ccircle cx='6.5' cy='118.5' r='1' fill='%23F4E6D8' fill-opacity='0.45'/%3E%3Ccircle cx='93.5' cy='118.5' r='1' fill='%23F4E6D8' fill-opacity='0.45'/%3E%3Cline x1='14' y1='0' x2='14' y2='24' stroke='%23F4E6D8' stroke-width='0.7' stroke-opacity='0.55'/%3E%3Cpolygon points='14,21.5 15.2,25 18.8,24.3 16.3,27 18.8,29.7 15.2,29 14,32.5 12.8,29 9.2,29.7 11.7,27 9.2,24.3 12.8,25' fill='%23E89C38'/%3E%3Cline x1='26' y1='0' x2='26' y2='14' stroke='%23F4E6D8' stroke-width='0.7' stroke-opacity='0.5'/%3E%3Ccircle cx='26' cy='18' r='4.2' fill='%236B1117'/%3E%3Ccircle cx='24.6' cy='16.6' r='1' fill='%23B84248' fill-opacity='0.6'/%3E%3Cline x1='74' y1='0' x2='74' y2='15' stroke='%23F4E6D8' stroke-width='0.7' stroke-opacity='0.5'/%3E%3Cpolygon points='74,14.8 74.9,17.4 77.6,16.9 75.8,19 77.6,21.1 74.9,20.6 74,23.2 73.1,20.6 70.4,21.1 72.2,19 70.4,16.9 73.1,17.4' fill='%23CF6E70'/%3E%3Cline x1='86' y1='0' x2='86' y2='21' stroke='%23F4E6D8' stroke-width='0.7' stroke-opacity='0.55'/%3E%3Crect x='84.5' y='20.5' width='3' height='2' rx='0.5' fill='%23E89C38'/%3E%3Ccircle cx='86' cy='26.8' r='4.8' fill='%232D7291'/%3E%3Ccircle cx='84.3' cy='25' r='1.2' fill='%2389C8E2' fill-opacity='0.65'/%3E%3Ccircle cx='33' cy='38' r='1.3' fill='%23E89C38'/%3E%3Ccircle cx='38' cy='34' r='0.9' fill='%23F4E6D8' fill-opacity='0.7'/%3E%3Ccircle cx='16' cy='53' r='1.1' fill='%23E89C38'/%3E%3Cpath d='M90,46 L86,49 L90,52 M93,47 L90,49 L93,51' fill='none' stroke='%233A85A3' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10,73 L14,76 L10,79' fill='none' stroke='%233A85A3' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg stroke='%23D98284' stroke-width='1.1' stroke-linecap='round'%3E%3Cline x1='86' y1='65' x2='86' y2='75'/%3E%3Cline x1='81.7' y1='67.5' x2='90.3' y2='72.5'/%3E%3Cline x1='90.3' y1='67.5' x2='81.7' y2='72.5'/%3E%3C/g%3E%3Ccircle cx='66' cy='105' r='1.3' fill='%23E89C38'/%3E%3Ccircle cx='74' cy='103' r='1' fill='%23D98284'/%3E%3Ccircle cx='58' cy='107' r='0.9' fill='%23F4E6D8' fill-opacity='0.7'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+        linear-gradient(165deg, #A32429 0%, #8E1D22 60%, #7C171B 100%) !important;
+    color: #F4E6D8 !important;
+    border-radius: 2px !important;
     overflow: hidden !important;
-    padding: 16px 4px 6px !important;
+    padding: 0 !important;
     flex-direction: column !important;
     justify-content: center !important;
     align-items: center !important;
     text-transform: none !important;
+    /* Annule le saturate(1.15) global pour garder les vraies teintes vintage */
+    filter: drop-shadow(1px 2px 1px rgba(15, 5, 25, 0.38)) drop-shadow(2px 4px 5px rgba(15, 5, 25, 0.15)) !important;
 }
 
-.etiquette.tag-noel::before {
-    content: "";
-    position: absolute;
-    inset: 4px;
-    border: 1px solid rgba(255, 242, 230, 0.2);
-    border-radius: 2px;
-    pointer-events: none;
+.planning-grid .etiquette.tag-noel::before {
+    display: none !important;
 }
 
 .etiquette.tag-noel .noel-wrap {
     display: flex;
     flex-direction: column;
     align-items: center;
-    transform: rotate(-6deg);
+    justify-content: center;
+    transform: rotate(-7deg);
+    margin-top: 12%;
     position: relative;
     z-index: 2;
 }
 
 .etiquette.tag-noel .noel-top {
-    font-size: 18px !important;
-    font-weight: 900 !important;
-    letter-spacing: 0.8px;
-    line-height: 0.95;
-    color: #708543 !important;
+    font-family: 'Oswald', 'Arial Narrow', 'Inter', sans-serif !important;
+    font-size: clamp(12px, calc(var(--h, 3) * 5.6px), 24px) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.6px;
+    line-height: 0.92;
+    color: #6B783A !important;
     text-transform: uppercase !important;
-    text-shadow: 0 1px 0 rgba(255, 242, 230, 0.35), 0 2px 4px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 1px 0 rgba(244, 230, 216, 0.22), 0 1px 3px rgba(0, 0, 0, 0.45);
     white-space: nowrap;
 }
 
-.etiquette.tag-noel .noel-top::before {
-    content: "✦";
-    color: #F2A93B;
-    font-size: 10px;
-    margin-right: 3px;
-    vertical-align: middle;
-}
-
+.etiquette.tag-noel .noel-top::before,
 .etiquette.tag-noel .noel-top::after {
-    content: "❄";
-    color: #E88D8D;
-    font-size: 10px;
-    margin-left: 3px;
-    vertical-align: middle;
+    display: none !important;
 }
 
 .etiquette.tag-noel .noel-bot {
-    font-family: 'Georgia', 'Times New Roman', serif !important;
-    font-style: italic !important;
-    font-weight: 900 !important;
-    font-size: 31px !important;
-    line-height: 0.95;
-    color: #FFF2E6 !important;
-    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
-    margin-top: 2px;
+    font-family: 'Lobster', 'Georgia', serif !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    font-size: clamp(18px, calc(var(--h, 3) * 8.8px), 36px) !important;
+    line-height: 0.92;
+    color: #F4E6D8 !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+    margin-top: -1px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1664,10 +1660,10 @@ html, body {
 .etiquette.tag-noel .noel-bot::after {
     content: "";
     display: block;
-    width: 84px;
-    height: 13px;
-    margin-top: 1px;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18'%3E%3Cpath d='M8,13 Q55,3 108,8 Q114,9 111,13 Q106,15 103,11' fill='none' stroke='%23FFF2E6' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='72' cy='14' r='2' fill='%23F2A93B'/%3E%3Ccircle cx='82' cy='12' r='1.5' fill='%23E88D8D'/%3E%3C/svg%3E") center / contain no-repeat;
+    width: clamp(46px, calc(var(--h, 3) * 20px), 88px);
+    height: clamp(8px, calc(var(--h, 3) * 3.5px), 14px);
+    margin-top: 2px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18'%3E%3Cpath d='M8,13 Q54,2 108,7 Q114,8 111,13 Q106,15 102,11' fill='none' stroke='%23F4E6D8' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 /* ==================================================================
    13 — PLANNING INTERACTIF (version consolidée)
