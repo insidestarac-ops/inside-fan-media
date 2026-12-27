@@ -1639,17 +1639,17 @@ html, body {
     margin-top: 2px;
 }
 
-/* Bonne Année 2027 (sur l'étiquette tag-noel) — format vertical 4:5 Art Déco */
+/* Bonne Année 2027 (sur l'étiquette tag-noel) — colorimétrie fidèle au réel */
 .planning-grid .etiquette.tag-noel {
     width: calc((var(--h, 3) * var(--row) - var(--line) - 2 * var(--gap)) * 0.78) !important;
     max-width: 82% !important;
     left: 50% !important;
     transform: translateX(-50%) !important;
     background:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Crect x='3.5' y='3.5' width='93' height='118' rx='1' fill='none' stroke='%23E8D5BC' stroke-width='0.75' stroke-opacity='0.55'/%3E%3Cpath d='M13,7 L87,7 L87,13 L93,13 L93,112 L87,112 L87,118 L13,118 L13,112 L7,112 L7,13 L13,13 Z' fill='none' stroke='%23E8D5BC' stroke-width='0.55' stroke-opacity='0.45'/%3E%3Cpath d='M7,17 L17,7 M7,22 L22,7 M93,17 L83,7 M93,22 L78,7 M7,108 L17,118 M7,103 L22,118 M93,108 L83,118 M93,103 L78,118' stroke='%23E8D5BC' stroke-width='0.5' stroke-opacity='0.45'/%3E%3Ccircle cx='10.5' cy='10.5' r='1.2' fill='%23F3E4CE' fill-opacity='0.7'/%3E%3Ccircle cx='89.5' cy='10.5' r='1.2' fill='%23F3E4CE' fill-opacity='0.7'/%3E%3Ccircle cx='10.5' cy='114.5' r='1.2' fill='%23F3E4CE' fill-opacity='0.7'/%3E%3Ccircle cx='89.5' cy='114.5' r='1.2' fill='%23F3E4CE' fill-opacity='0.7'/%3E%3Cline x1='50' y1='4' x2='50' y2='27' stroke='%23E8D5BC' stroke-width='0.6' stroke-opacity='0.65'/%3E%3Cpath d='M50,11 Q50.8,16 55,17 Q50.8,18 50,23 Q49.2,18 45,17 Q49.2,16 50,11 Z' fill='%23F5E8D6'/%3E%3Ccircle cx='50' cy='27' r='1.3' fill='%23F5E8D6'/%3E%3Cline x1='34' y1='7' x2='34' y2='22' stroke='%23E8D5BC' stroke-width='0.5' stroke-opacity='0.5'/%3E%3Cpolygon points='34,19 36,22 34,25 32,22' fill='%23E8D5BC' fill-opacity='0.85'/%3E%3Cline x1='66' y1='7' x2='66' y2='22' stroke='%23E8D5BC' stroke-width='0.5' stroke-opacity='0.5'/%3E%3Cpolygon points='66,19 68,22 66,25 64,22' fill='%23E8D5BC' fill-opacity='0.85'/%3E%3Cline x1='21' y1='7' x2='21' y2='30' stroke='%23E8D5BC' stroke-width='0.45' stroke-opacity='0.4'/%3E%3Ccircle cx='21' cy='31' r='1.1' fill='%23E8D5BC' fill-opacity='0.75'/%3E%3Cline x1='79' y1='7' x2='79' y2='30' stroke='%23E8D5BC' stroke-width='0.45' stroke-opacity='0.4'/%3E%3Ccircle cx='79' cy='31' r='1.1' fill='%23E8D5BC' fill-opacity='0.75'/%3E%3Cpath d='M7,57 Q7.8,61.7 12,62.5 Q7.8,63.3 7,68 Q6.2,63.3 2,62.5 Q6.2,61.7 7,57 Z' fill='%23F3E4CE' fill-opacity='0.85'/%3E%3Cpath d='M93,57 Q93.8,61.7 98,62.5 Q93.8,63.3 93,68 Q92.2,63.3 88,62.5 Q92.2,61.7 93,57 Z' fill='%23F3E4CE' fill-opacity='0.85'/%3E%3Cline x1='50' y1='102' x2='50' y2='121' stroke='%23E8D5BC' stroke-width='0.6' stroke-opacity='0.65'/%3E%3Cpath d='M50,101 Q50.8,106 55,107 Q50.8,108 50,113 Q49.2,108 45,107 Q49.2,106 50,101 Z' fill='%23F5E8D6'/%3E%3Ccircle cx='35' cy='108' r='1.2' fill='%23E8D5BC' fill-opacity='0.75'/%3E%3Ccircle cx='65' cy='108' r='1.2' fill='%23E8D5BC' fill-opacity='0.75'/%3E%3Ccircle cx='25' cy='103' r='0.9' fill='%23E8D5BC' fill-opacity='0.55'/%3E%3Ccircle cx='75' cy='103' r='0.9' fill='%23E8D5BC' fill-opacity='0.55'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
-        linear-gradient(165deg, #4B251D 0%, #381A14 55%, #26100C 100%) !important;
-    color: #F4E7D7 !important;
-    border: 1px solid #220D0A !important;
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Crect x='3.5' y='3.5' width='93' height='118' rx='1' fill='none' stroke='%23E8DDD4' stroke-width='0.85' stroke-opacity='0.68'/%3E%3Cpath d='M13,7 L87,7 L87,13 L93,13 L93,112 L87,112 L87,118 L13,118 L13,112 L7,112 L7,13 L13,13 Z' fill='none' stroke='%23E8DDD4' stroke-width='0.65' stroke-opacity='0.58'/%3E%3Cpath d='M7,17 L17,7 M7,22 L22,7 M93,17 L83,7 M93,22 L78,7 M7,108 L17,118 M7,103 L22,118 M93,108 L83,118 M93,103 L78,118' stroke='%23E8DDD4' stroke-width='0.6' stroke-opacity='0.55'/%3E%3Ccircle cx='10.5' cy='10.5' r='1.3' fill='%23EFE6DE' fill-opacity='0.8'/%3E%3Ccircle cx='89.5' cy='10.5' r='1.3' fill='%23EFE6DE' fill-opacity='0.8'/%3E%3Ccircle cx='10.5' cy='114.5' r='1.3' fill='%23EFE6DE' fill-opacity='0.8'/%3E%3Ccircle cx='89.5' cy='114.5' r='1.3' fill='%23EFE6DE' fill-opacity='0.8'/%3E%3Cline x1='50' y1='4' x2='50' y2='27' stroke='%23E8DDD4' stroke-width='0.65' stroke-opacity='0.75'/%3E%3Cpath d='M50,11 Q50.9,16 55.5,17 Q50.9,18 50,23 Q49.1,18 44.5,17 Q49.1,16 50,11 Z' fill='%23F2EAE3'/%3E%3Ccircle cx='50' cy='27' r='1.4' fill='%23F2EAE3'/%3E%3Cline x1='34' y1='7' x2='34' y2='22' stroke='%23E8DDD4' stroke-width='0.55' stroke-opacity='0.6'/%3E%3Cpolygon points='34,19 36.2,22 34,25 31.8,22' fill='%23E8DDD4' fill-opacity='0.9'/%3E%3Cline x1='66' y1='7' x2='66' y2='22' stroke='%23E8DDD4' stroke-width='0.55' stroke-opacity='0.6'/%3E%3Cpolygon points='66,19 68.2,22 66,25 63.8,22' fill='%23E8DDD4' fill-opacity='0.9'/%3E%3Cline x1='21' y1='7' x2='21' y2='30' stroke='%23E8DDD4' stroke-width='0.5' stroke-opacity='0.5'/%3E%3Ccircle cx='21' cy='31' r='1.2' fill='%23E8DDD4' fill-opacity='0.82'/%3E%3Cline x1='79' y1='7' x2='79' y2='30' stroke='%23E8DDD4' stroke-width='0.5' stroke-opacity='0.5'/%3E%3Ccircle cx='79' cy='31' r='1.2' fill='%23E8DDD4' fill-opacity='0.82'/%3E%3Cpath d='M7,57 Q7.9,61.7 12.2,62.5 Q7.9,63.3 7,68 Q6.1,63.3 1.8,62.5 Q6.1,61.7 7,57 Z' fill='%23EFE6DE' fill-opacity='0.9'/%3E%3Cpath d='M93,57 Q93.9,61.7 98.2,62.5 Q93.9,63.3 93,68 Q92.1,63.3 87.8,62.5 Q92.1,61.7 93,57 Z' fill='%23EFE6DE' fill-opacity='0.9'/%3E%3Cline x1='50' y1='102' x2='50' y2='121' stroke='%23E8DDD4' stroke-width='0.65' stroke-opacity='0.75'/%3E%3Cpath d='M50,101 Q50.9,106 55.5,107 Q50.9,108 50,113 Q49.1,108 44.5,107 Q49.1,106 50,101 Z' fill='%23F2EAE3'/%3E%3Ccircle cx='35' cy='108' r='1.3' fill='%23E8DDD4' fill-opacity='0.82'/%3E%3Ccircle cx='65' cy='108' r='1.3' fill='%23E8DDD4' fill-opacity='0.82'/%3E%3Ccircle cx='25' cy='103' r='1' fill='%23E8DDD4' fill-opacity='0.65'/%3E%3Ccircle cx='75' cy='103' r='1' fill='%23E8DDD4' fill-opacity='0.65'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+        linear-gradient(170deg, #523533 0%, #432A29 55%, #341F1F 100%) !important;
+    color: #EAE0D7 !important;
+    border: 1px solid #2A1818 !important;
     border-radius: 2px !important;
     overflow: hidden !important;
     padding: 0 !important;
@@ -1657,7 +1657,7 @@ html, body {
     justify-content: center !important;
     align-items: center !important;
     text-transform: uppercase !important;
-    filter: drop-shadow(1px 2px 1px rgba(15, 5, 25, 0.4)) drop-shadow(2px 4px 5px rgba(15, 5, 25, 0.16)) !important;
+    filter: drop-shadow(1px 2px 1px rgba(15, 5, 25, 0.35)) drop-shadow(2px 4px 5px rgba(15, 5, 25, 0.15)) !important;
 }
 
 .planning-grid .etiquette.tag-noel::before,
@@ -1684,7 +1684,7 @@ html, body {
     font-size: clamp(11px, calc(var(--h, 3) * 5.5px), 23px) !important;
     line-height: 0.94;
     letter-spacing: 0.4px;
-    color: #F4E7D7 !important;
+    color: #EAE0D7 !important;
     text-shadow: 0 1px 0 rgba(255, 248, 238, 0.25), 0 2px 4px rgba(15, 4, 2, 0.65);
     transform: scaleX(0.76) scaleY(1.2);
     white-space: nowrap;
@@ -1697,7 +1697,7 @@ html, body {
     font-size: clamp(12px, calc(var(--h, 3) * 6.0px), 25px) !important;
     line-height: 1;
     letter-spacing: 1px;
-    color: #F7ECDC !important;
+    color: #F2EAE3 !important;
     text-shadow: 0 1px 0 rgba(255, 248, 238, 0.3), 0 2px 4px rgba(15, 4, 2, 0.7);
     transform: scaleX(0.84) scaleY(1.12);
     margin-top: 2px;
